@@ -1,0 +1,37 @@
+# Acrobot environment ID (classic control swing-up task)
+env_id: Acrobot-v1
+
+# Random seed for reproducibility
+seed: 42
+
+# Number of episodes for CPU-friendly training
+episodes: 1000
+
+# Discount factor for future rewards
+gamma: 0.99
+
+# Learning rate for Adam optimizer
+learning_rate: 0.0001
+
+# Minibatch size sampled from replay buffer
+batch_size: 32
+
+# Replay buffer maximum transition count
+replay_buffer_size: 10000
+
+# Initial epsilon for epsilon-greedy exploration
+epsilon_start: 1.0
+
+# Minimum epsilon after decay
+epsilon_end: 0.05
+
+# Multiplicative epsilon decay applied each episode
+epsilon_decay: 0.995
+
+# Copy online network to target network every N episodes
+target_update_every_episodes: 20
+
+# Hidden layer sizes for Q-network MLP
+hidden_layers:
+  - 128
+  - 128

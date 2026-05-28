@@ -1,0 +1,3 @@
+# Compute Constraint Note
+
+All experiments were run on CPU-only hardware, so the training schedule was chosen to fit within a few hours while still producing interpretable learning curves. For this reason, CartPole used 1000 episodes and Acrobot used 1000 episodes, which are smaller than long-run deep RL settings commonly used for larger deep RL benchmarks. Despite the reduced budget, the expected trends remain observable: CartPole should show clear improvement and stabilization under suitable hyperparameters, while Acrobot typically improves more slowly and remains far from expert-level play at this scale. These constraints are practical for coursework reproducibility and fair CPU-only comparison.

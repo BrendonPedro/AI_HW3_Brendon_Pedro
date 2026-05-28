@@ -1,0 +1,14 @@
+env_id: CartPole-v1
+seed: 42
+episodes: 1000
+gamma: 0.99
+learning_rate: 0.001
+batch_size: 64
+replay_buffer_size: 10000
+epsilon_start: 1.0
+epsilon_end: 0.01
+epsilon_decay: 0.999
+target_update_every_episodes: 10
+hidden_layers:
+- 128
+- 128
